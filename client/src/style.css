@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "tailwind-scrollbar";
+@plugin "daisyui" {
+  themes: light --default;
+}
+@plugin "@tailwindcss/typography";
+body, html {
+  cursor: default !important;
+}
+
